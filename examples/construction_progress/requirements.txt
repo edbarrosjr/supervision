@@ -1,0 +1,4 @@
+supervision
+pandas
+openpyxl
+matplotlib
